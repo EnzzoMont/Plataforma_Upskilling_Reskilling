@@ -1,0 +1,9 @@
+GLOBAL SOLUTION 2025 - 3ESPR - PLATAFORMA DE UPSKILLING/RESKILLING
+
+INTEGRANTE:
+Caio Freitas - RM:553190
+Enzzo Monteiro - RM:552616
+Lana Andrade - RM:552596
+
+RESUMO DA SOLUÇÃO SOLICITADA:
+API RESTful em Python/FastAPI para uma plataforma de Upskilling, com 2 CRUDs (Usuários e Trilhas), conexão com MySQL, migrações com Alembic e tratamento de exceções.
